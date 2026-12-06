@@ -1,19 +1,14 @@
 <div align="center">
 
-# Timuçin Aydoğdu
+# Timuçin AYDOĞDU
 
-**Data Center Systems & Infrastructure · Networking · Linux · Automation · Audit**
+**Network & Data Center Engineering** · IoT · Embedded Systems · Drones
 
-Adana, Türkiye
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://github.com/timucinaydogdu/NetworkEngineering)
+[![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)](https://github.com/timucinaydogdu/NetworkEngineering)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/timucinaydogdu/NetworkEngineering)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/timucinaydogdu)
 
-![Networking](https://img.shields.io/badge/Networking-1f2937?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-1f2937?style=flat-square&logo=linux&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-1f2937?style=flat-square&logo=apple&logoColor=white)
-![Virtualization](https://img.shields.io/badge/Virtualization-1f2937?style=flat-square)
-![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-1f2937?style=flat-square&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
@@ -21,77 +16,54 @@ Adana, Türkiye
 
 ## About
 
-I am building a career in **data center systems administration and infrastructure auditing**. My path started in interior design and CAD drafting (six years, AutoCAD and SolidWorks certified) and is now moving into IT infrastructure, supported by degrees in computer programming and business administration.
+I am a network engineer in training, working toward data center systems administration and auditing. Every topic I study is documented as concise notes followed by a reproducible lab report, and I build small tools to practise what I learn. I am also exploring IoT, embedded systems and drone development.
 
-I learn by building: home labs, written runbooks, and documented evidence for every exercise. My long-term aim is to install, manage and monitor data center servers, then audit operations against international standards such as **ISO/IEC 27001**, **ANSI/TIA-942** and the **Uptime Institute Tier** framework.
+## Featured projects
 
-## Featured project: [NetworkEngineering](https://github.com/timucinaydogdu/NetworkEngineering)
-
-A structured learning repository for **network and data center engineering**: concise study notes, each followed by a lab report run on macOS with the real command and its (redacted) output. It is designed to grow with my roadmap, from networking into server systems, virtualization, network security, monitoring and automation.
-
-| Module | Topic | Status |
+| Project | Description | Language |
 |---|---|---|
-| [A1](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A1_NetworkBasics.md) | Network basics: client/server, IP, MAC, port, socket, protocol, packet, frame | Published |
-| [A2](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A2_NetworkTypes.md) | Network types and measures: bandwidth, latency, throughput, LAN/WAN/SAN/VPN | Published |
-| [A3](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A3_CableAndDevices.md) | Cables and devices: copper, DAC, fiber, hub, switch, router, access point | Published |
-| [A4](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A4_ProtocolsAndPorts.md) | Protocols, ports, TCP/UDP and ARP | Published |
-| [A5](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A5_TCP-IP-AndOSI_Models.md) | OSI and TCP/IP models, encapsulation, layer-by-layer troubleshooting | Published |
-| [A6](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A6_BinarySystemAndIPv4.md) | Binary system and IPv4 | Published |
-| A7 | Subnetting calculations | In progress |
-| A8 | VLSM | In progress |
-| A9 | IPv6 | In progress |
-| A10 | Routing basics | In progress |
+| [IP Plan Generator](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/Samples/ip-plan.sh) | Allocates address blocks for VLANs using VLSM or equal-size division. Reports gateway, host range and broadcast for each network. | Bash |
+| [Subnet Calculator](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/Samples/subnet.sh) | Given an IPv4 address and prefix or mask, reports network, wildcard, host range, broadcast, neighbouring hosts and the binary form. | POSIX sh |
+| [Network Diagnostics](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/Samples/AgTeshis.sh) | Checks connectivity layer by layer on macOS: interface, IP address, gateway, internet, DNS and HTTPS. | Bash |
 
-All lab commands are collected in [`LabCodes.md`](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/LabCodes.md) (`ifconfig`, `arp`, `ping`, `traceroute`, `nc`, `dig`, `curl`, `tcpdump`, `netstat`).
+All sample scripts and their output are listed in the [Samples index](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/Samples/Samples.md).
 
-## Focus areas
+## Networking coursework
 
-| Area | What I work on |
-|---|---|
-| **Networking** | Addressing and subnetting, VLANs, routing, DHCP/DNS, ACLs, packet analysis with Wireshark and tcpdump |
-| **Servers** | Linux administration (RHEL family), Windows Server, hardware and lifecycle |
-| **Virtualization & storage** | Hypervisors, clustering, backup, restore testing, disaster recovery |
-| **Operations & automation** | Monitoring (Prometheus, Grafana), Python, Ansible, SOP/MOP/EOP |
-| **Facilities awareness** | Power, cooling, redundancy (N, N+1, 2N), single points of failure |
-| **Audit & compliance** | Control matrices, evidence collection, findings, audit reporting |
+The [NetworkEngineering](https://github.com/timucinaydogdu/NetworkEngineering) repository contains my study notes and lab reports. Notes are written in Turkish; commands and technical terms are in English. Lab commands are collected in [LabCodes.md](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/LabCodes.md).
 
-## Certification roadmap
+**Module A: Networking fundamentals**
 
-| Phase | Focus | Target | Status |
+| No | Topic | No | Topic |
 |---|---|---|---|
-| Foundation | Linux CLI, Git, shell scripting | n/a | Done |
-| F1 | Networking | Cisco CCNA | In progress |
-| F2 | Linux administration | Red Hat RHCSA | Planned |
-| F3 | Windows Server, server hardware | Microsoft Windows Server | Planned |
-| F4 | Virtualization, storage, backup/DR | VMware VCP or Proxmox lab portfolio | Planned |
-| F5 | Monitoring, automation, operations | EPI CDCP / CNet CDCTP | Planned |
-| F6 | Audit fundamentals | ISO/IEC 27001 Lead Auditor | Planned |
-| F7 | Data center standards | TIA-942, Uptime ATS | Planned |
+| A1 | [Network basics](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A1_NetworkBasics.md) | A8 | [IPv6](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A8_IPv6.md) |
+| A2 | [Network types](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A2_NetworkTypes.md) | A9 | [Routers and routing](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A9_RoutingBasics.md) |
+| A3 | [Cables and devices](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A3_CableAndDevices.md) | A10 | [Switching and VLANs](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A10_Switching%26VLAN.md) |
+| A4 | [Protocols, ports and ARP](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A4_ProtocolsAndPorts.md) | A11 | [DHCP, DNS and NAT](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A11_DHCP%26DNS%26NAT.md) |
+| A5 | [OSI and TCP/IP models](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A5_TCP-IP-AndOSI_Models.md) | A12 | [Common network problems](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A12_NetworkProblems.md) |
+| A6 | [Binary system and IPv4](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A6_BinarySystemAndIPv4.md) | A13 | [Cisco IOS CLI](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A13_CiscoIOS_CLI.md) |
+| A7 | [Subnetting and VLSM](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A7_SubnettingCalculations%26VLSM.md) | A14 | [Cisco VLAN and trunk](https://github.com/timucinaydogdu/NetworkEngineering/blob/main/A_NetworkEngineeringBasics/A14_CiscoVLAN_TRUNK.md) |
 
-## Repositories
+## Skills
 
-- [`NetworkEngineering`](https://github.com/timucinaydogdu/NetworkEngineering): networking notes and macOS lab reports, growing toward servers, virtualization, security, monitoring and automation
-- [`linux-embedded`](https://github.com/timucinaydogdu/linux-embedded): Linux, terminal, shell scripting and environment setup
-- [`cs-fundamentals`](https://github.com/timucinaydogdu/cs-fundamentals): Python notes, code examples and programming fundamentals
-- [`arduino-projects`](https://github.com/timucinaydogdu/arduino-projects): sensors, actuators and IoT components in C/C++
+| Area | Technologies |
+|---|---|
+| Networking | IPv4/IPv6, subnetting and VLSM, routing, switching and VLANs, DHCP, DNS, NAT |
+| Network platforms | Cisco IOS CLI, Cisco Packet Tracer |
+| Operating systems | macOS, Linux, Windows |
 
-**In preparation** (published as each lab phase is completed)
 
-- `linux-server-hardening`: server build, hardening checklist and runbooks
-- `monitoring-stack`: Prometheus and Grafana with alert rules
-- `datacenter-automation`: Python and Ansible inventory and configuration-drift checks
-- `datacenter-ops-templates`: SOP, MOP, EOP, incident and change templates
-- `datacenter-audit-toolkit`: control matrix, evidence list and a sample audit report
-- `datacenter-floorplan`: rack elevation and floor plan drawn with CAD precision
+## Roadmap
 
-## Also in my toolbox
+| Stage | Focus | Status |
+|---|---|---|
+| 1 | Networking fundamentals (Module A) | In progress |
+| 2 | CCNA-level labs: switching, VLANs and routing | Planned |
+| 3 | Linux server administration | Planned |
+| 4 | Virtualization and storage | Planned |
+| 5 | Network security, monitoring and automation | Planned |
+| 6 | IoT, embedded systems and drone development | Planned |
 
-Embedded and IoT fundamentals (Arduino, Raspberry Pi, MQTT) give me a hands-on view of sensors, protocols and device monitoring, which carries directly into infrastructure telemetry.
+## Contact
 
-## Languages
-
-Turkish (native) · English (technical, improving daily) · Japanese (learning)
-
----
-
-<sub>All repositories are built in personal labs with fictional data. They contain no employer or customer information.</sub>
+GitHub: [@timucinaydogdu](https://github.com/timucinaydogdu)
