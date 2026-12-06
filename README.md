@@ -2,7 +2,7 @@
 
 # Timuçin AYDOĞDU
 
-**Network & Data Center Engineering** · IoT · Embedded Systems · Drones
+**Network & Data Center Engineering** 
 
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://github.com/timucinaydogdu/NetworkEngineering)
 [![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)](https://github.com/timucinaydogdu/NetworkEngineering)
@@ -52,18 +52,34 @@ The [NetworkEngineering](https://github.com/timucinaydogdu/NetworkEngineering) r
 | Network platforms | Cisco IOS CLI, Cisco Packet Tracer |
 | Operating systems | macOS, Linux, Windows |
 
-
 ## Roadmap
 
 | Stage | Focus | Status |
 |---|---|---|
-| 1 | Networking fundamentals (Module A) | In progress |
-| 2 | CCNA-level labs: switching, VLANs and routing | Planned |
+| 1 | Networking fundamentals (Module A) | OK |
+| 2 | CCNA-level labs: switching, VLANs and routing | In progress |
 | 3 | Linux server administration | Planned |
 | 4 | Virtualization and storage | Planned |
 | 5 | Network security, monitoring and automation | Planned |
 | 6 | IoT, embedded systems and drone development | Planned |
+<div align="center">
 
-## Contact
+## 🔥 Contribution Streak
 
-GitHub: [@timucinaydogdu](https://github.com/timucinaydogdu)
+</div>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=timucinaydogdu&theme=tokyonight&hide_border=true" width="80%" />
+</p>
+
+<p align="center">
+  <i>Learning, building and improving — one commit at a time.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/timucinaydogdu">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+
